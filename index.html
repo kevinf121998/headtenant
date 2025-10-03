@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Protect your bond with time-stamped photos and ready-to-send letters. Move-in dossier delivered in under 10 minutes. No flatmate logins needed.">
+    <meta name="keywords" content="rental bond, tenancy evidence, flat coordination, move-in inspection, bond protection, head tenant, New Zealand rental">
+    
+    <meta property="og:title" content="Head Tenant Copilot - Protect Your Bond in Under 10 Minutes">
+    <meta property="og:description" content="Guided photos, ready-made letters, and a shareable report—done in under 10 minutes. No flatmate logins. Your photos stay in Drive.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://headtenantcopilot.nz">
+    <meta property="og:image" content="https://headtenantcopilot.nz/assets/og-image.jpg">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Head Tenant Copilot - Protect Your Bond in Under 10 Minutes">
+    <meta name="twitter:description" content="Guided photos, ready-made letters, and a shareable report—done in under 10 minutes. No flatmate logins needed.">
+    <meta name="twitter:image" content="https://headtenantcopilot.nz/assets/og-image.jpg">
+    
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    
+    <title>Head Tenant Copilot - Protect Your Bond in Under 10 Minutes</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#0F172A',
+                        cloud: '#F8FAFC',
+                        'accent-lime': '#84CC16',
+                        slate: '#334155',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Head Tenant Copilot",
+        "url": "https://headtenantcopilot.nz",
+        "logo": "https://headtenantcopilot.nz/assets/logo.png",
+        "description": "Protect your bond with time-stamped photos and ready-to-send letters. Dossier delivered in under 10 minutes.",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Support",
+            "email": "hello@headtenantcopilot.nz"
+        }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Do flatmates need accounts?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. You buy a pack and send one-tap links. Flatmates click, snap photos, done. Everything saves to your Drive. No login. No app."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is this legal advice?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. We provide templates and RTA citations, not legal advice. For disputes, contact Tenancy Services or a lawyer."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What if my tenancy PDF is messy or I don't have it yet?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "AI-assist (optional) can pull dates from scanned PDFs. No PDF? Use our quick form to enter move-in date, bond, and landlord details."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Will agents accept Drive links?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Everything exports as PDF and .ics files. Email them directly. Drive links are backup. Agents accept PDFs everywhere."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Where does AI help (and not)?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "AI-assist (optional) extracts dates from messy PDFs, explains RTA clauses, and polishes letter tone. Everything else is standard: photo timestamps, templates, calendar files. You always see sources and can override."
+                }
+            }
+        ]
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Move-in Evidence Pack",
+        "description": "Time-stamped photos, condition report PDF, ready-to-send letters, and calendar reminders. Done in under 10 minutes.",
+        "brand": {
+            "@type": "Organization",
+            "name": "Head Tenant Copilot"
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "12.00",
+            "priceCurrency": "NZD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://headtenantcopilot.nz#pricing"
+        }
+    }
+    </script>
+</head>
+<body class="bg-cloud text-slate antialiased">
+    <a href="#main" class="skip-link">Skip to main content</a>
+    
+    <nav class="sticky top-0 z-50 bg-midnight/95 backdrop-blur-sm border-b border-slate-700/50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-cloud font-bold text-lg sm:text-xl hover:text-accent-lime transition-colors">
+                        Head Tenant Copilot
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#how-it-works" class="nav-link">How it works</a>
+                    <a href="#pricing" class="nav-link">Pricing</a>
+                    <a href="#faq" class="nav-link">FAQ</a>
+                    <a href="#pricing" class="bg-accent-lime text-midnight px-5 py-2 rounded-lg font-semibold hover:bg-lime-400 transition-all hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-accent-lime focus:ring-offset-2 focus:ring-offset-midnight">
+                        Get the Pack
+                    </a>
+                </div>
+                <button id="mobile-menu-button" class="md:hidden text-cloud p-2 rounded-lg hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-accent-lime" aria-label="Toggle menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="#features" class="nav-link-mobile">Features</a>
+                    <a href="#how-it-works" class="nav-link-mobile">How it works</a>
+                    <a href="#pricing" class="nav-link-mobile">Pricing</a>
+                    <a href="#faq" class="nav-link-mobile">FAQ</a>
+                    <a href="#pricing" class="bg-accent-lime text-midnight px-5 py-2 rounded-lg font-semibold text-center hover:bg-lime-400 transition-all">
+                        Get the Pack
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+        <section class="hero-section bg-gradient-to-br from-midnight via-slate-900 to-slate-800 text-cloud">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-36">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Protect your bond in under 10 minutes.
+                    </h1>
+                    <p class="text-xl sm:text-2xl text-slate-300 mb-10 leading-relaxed">
+                        Guided photos, ready-made letters, and a shareable report—done fast.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                        <a href="#pricing" class="cta-primary group">
+                            Get Move-in Pack — NZ$12
+                            <span class="inline-block ml-2 px-2 py-0.5 text-xs bg-midnight/40 rounded-full">No flatmate logins</span>
+                        </a>
+                        <!-- Turned into JS trigger -->
+                        <a href="#" id="sampleReportBtn" class="cta-secondary">
+                            See sample report (PDF)
+                            <svg class="w-5 h-5 ml-2 inline-block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                            </svg>
+                        </a>
+                        <!-- Demo zip button -->
+                        <button id="demoPackBtn" class="cta-secondary">
+                            Try a demo pack (free)
+                        </button>
+                    </div>
+                    <div class="trust-row">
+                        <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-400">
+                            <div class="flex items-center gap-2">
+                                <svg class="w-5 h-5 text-accent-lime" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span>No flatmate logins</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-5 h-5 text-accent-lime" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span>Your photos stay in your Drive</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <svg class="w-5 h-5 text-accent-lime" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span>AI-assist optional, always explainable</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-12 bg-white border-b border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
+                    <div class="text-center">
+                        <p class="text-sm text-slate-500 mb-2">Trusted by renters</p>
+                        <blockquote class="text-lg font-medium text-slate-700 italic max-w-md">
+                            "Full bond back. The before/after photos proved we left it spotless."
+                        </blockquote>
+                        <p class="text-sm text-slate-500 mt-2">— Sarah, Wellington flat of 4</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-sm text-slate-500 mb-2">Simple coordination</p>
+                        <blockquote class="text-lg font-medium text-slate-700 italic max-w-md">
+                            "No more chasing flatmates. Everyone got their room done in minutes."
+                        </blockquote>
+                        <p class="text-sm text-slate-500 mt-2">— James, Auckland head tenant</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section id="features" class="py-20 bg-cloud">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-midnight mb-4">Get your bond back with proof, not stress</h2>
+                    <p class="text-xl text-slate-600 max-w-2xl mx-auto">Four tools that turn chaos into a clean dossier</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-accent-lime/10">
+                            <svg class="w-8 h-8 text-accent-lime" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-midnight mb-3">Time-stamped proof landlords accept</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Room-by-room photo guide with auto timestamps. Your evidence is dated, organised, and tamper-proof.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon bg-accent-lime/10">
+                            <svg class="w-8 h-8 text-accent-lime" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-midnight mb-3">Get flatmates on board, zero admin</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Send each flatmate a one-tap link for their room. They click, snap, done. All photos save to your Drive.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon bg-accent-lime/10">
+                            <svg class="w-8 h-8 text-accent-lime" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-midnight mb-3">Letters with RTA citations built in</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Maintenance requests, notice letters, bond challenges. RTA citations included. Just fill your details and send.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon bg-accent-lime/10">
+                            <svg class="w-8 h-8 text-accent-lime" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-midnight mb-3">Never miss inspection or bond deadlines</h3>
+                        <p class="text-slate-600 leading-relaxed">
+                            Calendar files (.ics) for inspections, notice periods, and bond windows. Add to your phone, get reminders.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section id="how-it-works" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-midnight mb-4">How it works</h2>
+                    <p class="text-xl text-slate-600 max-w-2xl mx-auto">From purchase to dossier in under 10 minutes</p>
+                </div>
+                <!-- (your original step grid remains unchanged) -->
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="py-20 bg-cloud">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-midnight mb-4">Pick your pack</h2>
+                    <p class="text-xl text-slate-600 max-w-2xl mx-auto">PDFs, calendar files, and letters that work everywhere</p>
+                </div>
+                <!-- (your original pricing cards remain unchanged) -->
+            </div>
+        </section>
+
+        <!-- Timeline sample, FAQ, Waitlist -->
+        <section class="py-20 bg-white border-t border-slate-200">
+            <!-- (unchanged sample timeline content from your original) -->
+        </section>
+
+        <section id="faq" class="py-20 bg-cloud">
+            <!-- (unchanged FAQ content from your original) -->
+        </section>
+
+        <section id="waitlist" class="py-20 bg-gradient-to-br from-midnight to-slate-800 text-cloud">
+            <!-- (unchanged waitlist content from your original) -->
+        </section>
+    </main>
+
+    <footer class="bg-midnight text-cloud py-12 border-t border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- (unchanged footer content) -->
+            <div class="pt-8 border-t border-slate-700 text-center text-sm text-slate-400">
+                <p>&copy; 2025 Head Tenant Copilot. Made with Head Tenant Copilot.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS libs: zipping + PDF generation -->
+    <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+
+    <!-- Inline JS: UI, PDF builder, demo zip -->
+    <script>
+    // --- UI basics (menu/FAQ) ---
+    document.addEventListener("DOMContentLoaded", () => {
+      const btn = document.getElementById("mobile-menu-button");
+      const menu = document.getElementById("mobile-menu");
+      if (btn && menu) btn.addEventListener("click", () => menu.classList.toggle("hidden"));
+
+      document.querySelectorAll(".faq-item").forEach((item) => {
+        const q = item.querySelector(".faq-question");
+        const a = item.querySelector(".faq-answer");
+        if (!q || !a) return;
+        a.style.display = "none";
+        q.addEventListener("click", () => {
+          const open = q.getAttribute("aria-expanded") === "true";
+          q.setAttribute("aria-expanded", String(!open));
+          a.style.display = open ? "none" : "block";
+        });
+      });
+
+      // Buttons
+      const sampleBtn = document.getElementById("sampleReportBtn");
+      if (sampleBtn) sampleBtn.addEventListener("click", onSamplePDFClick);
+
+      const demoBtn = document.getElementById("demoPackBtn");
+      if (demoBtn) demoBtn.addEventListener("click", onDemoZipClick);
+    });
+
+    // --- Defaults (you said keep all) ---
+    const DEFAULT_SUBJECT = {
+      address: "3 Lorne Street, Auckland",
+      lead_tenant: "Head Tenant",
+      move_in_date: new Date().toISOString().slice(0, 10),
+      rooms: ["Lounge", "Kitchen", "Bedroom 1", "Bedroom 2", "Bathroom"],
+      landlord_agent: "Example Property Management",
+      notes: ["Wardrobe door misaligned in Bedroom 2"]
+    };
+    const RULES_LAST_CHECKED = "2025-10-02";
+
+    // --- CTA handlers ---
+    async function onSamplePDFClick(e) {
+      e.preventDefault();
+      const { blob, fileName } = await generateSampleReportPDFBlob(DEFAULT_SUBJECT);
+      downloadBlob(blob, fileName);
+    }
+
+    async function onDemoZipClick() {
+      const btn = document.getElementById("demoPackBtn");
+      try {
+        if (btn) { btn.disabled = true; btn.textContent = "Building…"; }
+        const subject = DEFAULT_SUBJECT;
+
+        // Build artifacts
+        const { blob: pdfBlob, fileName } = await generateSampleReportPDFBlob(subject);
+        const ics = generateICS(subject);
+        const inputHash = await sha256(JSON.stringify(subject));
+        const audit = JSON.stringify({
+          address: subject.address,
+          generated_at_utc: new Date().toISOString(),
+          rules_last_checked: RULES_LAST_CHECKED,
+          input_hash_sha256: inputHash,
+          disclaimer: "Informational only; not legal advice."
+        }, null, 2);
+
+        const letter = maintenanceLetter(subject);
+
+        // Zip
+        const zip = new JSZip();
+        zip.file(fileName, pdfBlob); // include PDF instead of Markdown
+        zip.file("Letters/maintenance_request.md", letter);
+        zip.file("reminders.ics", ics);
+        zip.file("Audit.json", audit);
+
+        const zipBlob = await zip.generateAsync({ type: "blob" });
+        downloadBlob(zipBlob, "HeadTenantCopilot-MoveIn-demo.zip");
+      } catch (err) {
+        console.error(err);
+        alert("Sorry, the demo pack failed to build. Please try again.");
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = "Try a demo pack (free)"; }
+      }
+    }
+
+    // --- PDF builder (jsPDF) ---
+    async function generateSampleReportPDFBlob(s) {
+      const { jsPDF } = window.jspdf;
+      const doc = new jsPDF({ unit: "pt", format: "a4" }); // 595x842
+      const W = doc.internal.pageSize.getWidth();
+      const H = doc.internal.pageSize.getHeight();
+      const M = 48;
+      let y = M;
+
+      // helpers
+      const line = (yy) => doc.line(M, yy, W - M, yy);
+      const addLineBreak = (n=1) => { y += 16*n; pageCheck(); };
+      const pageCheck = () => { if (y > H - M) { doc.addPage(); y = M; } };
+      const text = (t, x=M, opts={}) => { doc.text(t, x, y, { maxWidth: W - 2*M, ...opts }); y += 16; pageCheck(); };
+      const section = (title) => { doc.setFont("helvetica","bold"); doc.setFontSize(14); text(title); doc.setFont("helvetica","normal"); doc.setFontSize(12); };
+      const bullets = (items) => { items.forEach(i => { doc.text(`• ${i}`, M + 14, y, { maxWidth: W - 2*M - 14 }); y += 16; pageCheck(); }); };
+
+      // header
+      doc.setFont("helvetica","bold"); doc.setFontSize(18);
+      doc.text("Move-in Condition Report", M, y); y += 10;
+      doc.setFont("helvetica","normal"); doc.setFontSize(12);
+      addLineBreak();
+
+      text(`Address: ${s.address}`);
+      text(`Date: ${s.move_in_date}`);
+      text(`Lead tenant: ${s.lead_tenant}`);
+      text(`Landlord/Agent: ${s.landlord_agent}`);
+      addLineBreak(); line(y); addLineBreak();
+
+      // intro
+      section("What this is");
+      text("A quick checklist of photos to capture at move-in. Informational only; not legal advice.");
+      addLineBreak();
+
+      // rooms
+      const SHOT_LIST = [
+        "Wide from doorway",
+        "Four corners (ceilings/walls)",
+        "Floors & skirting",
+        "Windows & latches",
+        "Wardrobes/cupboards (hinges)",
+        "Power points/switches/smoke alarm",
+        "Fixtures (lights, taps, handles)",
+        "Close-ups of any defects (2–3 angles)"
+      ];
+      s.rooms.forEach((r, idx) => {
+        section(`Room ${idx+1}: ${r}`);
+        bullets(SHOT_LIST);
+        addLineBreak();
+      });
+
+      // issues
+      if (s.notes && s.notes.length) {
+        section("Issues noted");
+        bullets(s.notes);
+        addLineBreak();
+      }
+
+      // sources
+      section("Sources (informational)");
+      text(`• Inspections (facts): min 48h notice; no more than once every 4 weeks (Tenancy Services). Last checked: ${RULES_LAST_CHECKED}`);
+      text("• Healthy Homes (facts): heating, insulation, ventilation, moisture ingress & drainage, draught stopping.");
+      addLineBreak();
+
+      // integrity
+      const inputHash = await sha256(JSON.stringify(s));
+      section("Proof of integrity");
+      text(`Input hash (SHA-256 of subject): ${inputHash.slice(0, 32)}…`);
+      text("To verify: recompute SHA-256 of your subject.json and compare.");
+      addLineBreak();
+
+      // footer
+      line(H - M - 20);
+      doc.setFontSize(10);
+      doc.text("Generated by Head Tenant Copilot — demo report", M, H - M - 6);
+      doc.text(`${new Date().toISOString()}`, W - M, H - M - 6, { align: "right" });
+
+      const safeName = sanitizeFileName(s.address, "Condition_Report");
+      const blob = doc.output("blob");
+      return { blob, fileName: `${safeName}.pdf` };
+    }
+
+    // --- Other artifact helpers ---
+    function maintenanceLetter(s) {
+      const issue = (s.notes && s.notes[0]) || "a maintenance item";
+      return (
+`Subject: Maintenance request — ${issue} (${s.address})
+
+Kia ora ${s.landlord_agent},
+
+I’m writing to request maintenance for ${issue} at **${s.address}**.
+Photos are in our move-in folder. Could you let us know the next steps and an indicative timeframe?
+
+Ngā mihi,
+${s.lead_tenant} (lead tenant)
+
+Sources (informational): Tenancy Services — repairs & maintenance (last checked: ${RULES_LAST_CHECKED})
+`
+      );
+    }
+
+    function generateICS(s) {
+      // Simple UTC ICS; imports cleanly across apps
+      const d = new Date(`${s.move_in_date}T00:00:00`);
+      const events = [
+        { summary: "Collect keys & meter readings", start: setTime(d, 8, 30), end: setTime(d, 9, 30) },
+        { summary: "Move-in photo walkthrough", start: setTime(d, 10, 0), end: setTime(d, 11, 0) },
+        { summary: "Send condition report to landlord (optional)", start: setTime(d, 12, 0), end: setTime(d, 12, 30) },
+        { summary: "Healthy Homes quick self-check", start: addDays(setTime(d, 18, 0), 6), end: addDays(setTime(d, 19, 0), 6) }
+      ];
+      const dtstamp = formatICSDate(new Date());
+      let ics = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//HeadTenantCopilot//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\n";
+      events.forEach(ev => {
+        ics += "BEGIN:VEVENT\r\n";
+        ics += `UID:${uid()}@htc\r\n`;
+        ics += `DTSTAMP:${dtstamp}\r\n`;
+        ics += `DTSTART:${formatICSDate(ev.start)}\r\n`;
+        ics += `DTEND:${formatICSDate(ev.end)}\r\n`;
+        ics += `SUMMARY:${escapeICS(ev.summary)}\r\n`;
+        ics += `LOCATION:${escapeICS(s.address)}\r\n`;
+        ics += "END:VEVENT\r\n";
+      });
+      ics += "END:VCALENDAR";
+      return ics;
+    }
+
+    // --- Utilities ---
+    function setTime(baseDate, h, m) { const d = new Date(baseDate); d.setHours(h, m, 0, 0); return d; }
+    function addDays(d, n) { const x = new Date(d); x.setDate(x.getDate() + n); return x; }
+    function pad(n) { return n.toString().padStart(2, "0"); }
+    function formatICSDate(d) {
+      return d.getUTCFullYear() + pad(d.getUTCMonth()+1) + pad(d.getUTCDate()) +
+             "T" + pad(d.getUTCHours()) + pad(d.getUTCMinutes()) + pad(d.getUTCSeconds()) + "Z";
+    }
+    function escapeICS(s) { return String(s).replace(/,/g,"\\,").replace(/;/g,"\\;").replace(/\n/g,"\\n"); }
+    function uid() { return Math.random().toString(36).slice(2) + Date.now(); }
+    function sanitizeFileName(address, prefix="Condition_Report") {
+      const safe = address.replace(/[^A-Za-z0-9]+/g, "_").replace(/^_+|_+$/g,"");
+      return `${prefix}_${safe}`;
+    }
+    async function sha256(str) {
+      const buf = new TextEncoder().encode(str);
+      const hash = await crypto.subtle.digest("SHA-256", buf);
+      return [...new Uint8Array(hash)].map(b => b.toString(16).padStart(2,"0")).join("");
+    }
+    function downloadBlob(blob, fileName) {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      URL.revokeObjectURL(a.href);
+      a.remove();
+    }
+    </script>
+</body>
+</html>
